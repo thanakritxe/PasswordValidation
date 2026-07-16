@@ -48,8 +48,9 @@ public class TestRunner {
         check("password len < 8",PasswordValidator.validate("aBCde")==false );
 
 
-        check("password len > 20",PasswordValidator.validate("aBCde")==false );
+        check("password len > 20",PasswordValidator.validate("aBCdejfisuakiokfjghyf")==false );
 
+        check("password len = 20",PasswordValidator.validate("aBCdehsgdfjiuyfhj1i0")==true );
 
         check("password no thai laugaes",PasswordValidator.validate("อดีตเบต้าเทสเตอร์")==false );
 
